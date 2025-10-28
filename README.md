@@ -1,0 +1,1 @@
+Just simple Star-Pyramid
